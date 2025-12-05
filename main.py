@@ -1,3 +1,4 @@
+#Kisel artyom
 from PIL import Image
 import ImageClasses as IS
         

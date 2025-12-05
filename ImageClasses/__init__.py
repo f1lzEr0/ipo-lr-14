@@ -1,3 +1,4 @@
+#Kisel artyom
 from PIL import Image, ImageFilter, ImageDraw, ImageFont
 
 class ImageHandler():
